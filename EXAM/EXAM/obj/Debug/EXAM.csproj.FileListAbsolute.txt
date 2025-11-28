@@ -1,0 +1,8 @@
+C:\Users\Johana PC\source\repos\EXAM\EXAM\bin\Debug\EXAM.exe.config
+C:\Users\Johana PC\source\repos\EXAM\EXAM\bin\Debug\EXAM.exe
+C:\Users\Johana PC\source\repos\EXAM\EXAM\bin\Debug\EXAM.pdb
+C:\Users\Johana PC\source\repos\EXAM\EXAM\obj\Debug\EXAM.csproj.AssemblyReference.cache
+C:\Users\Johana PC\source\repos\EXAM\EXAM\obj\Debug\EXAM.csproj.CoreCompileInputs.cache
+C:\Users\Johana PC\source\repos\EXAM\EXAM\obj\Debug\EXAM.exe
+C:\Users\Johana PC\source\repos\EXAM\EXAM\obj\Debug\EXAM.pdb
+C:\Users\Johana PC\source\repos\EXAM\EXAM\obj\Debug\EXAM.exe.config
